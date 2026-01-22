@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+    <!-- Extensión: botón para marcar como prestado -->
+    <record id="view_library_book_form_borrow_extend" model="ir.ui.view">
+        <field name="name">library.book.form.borrow.extend</field>
+        <field name="model">library.book</field>
+        <field name="inherit_id" ref="library.view_library_book_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//form/header" position="inside">
+                <button name="action_mark_borrowed"
+                        type="object"
+                        string="Mark as Borrowed"
+                        class="oe_highlight"
+                        groups="library.group_library_librarian"/>
+            </xpath>
+        </field>
+    </record>
+</odoo>
+

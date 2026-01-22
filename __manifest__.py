@@ -1,0 +1,21 @@
+{
+    "name": "Library",
+    "summary": "Gestión sencilla de libros con préstamos y estados",
+    "version": "17.0.1.0.0",
+    "author": "dclicksoluciones",
+    "license": "LGPL-3",
+    "website": "https://www.dclicksoluciones.com/",
+    "category": "Services",
+    "depends": ["base", "mail"],
+    "data": [
+        "security/library_security.xml",
+        "security/ir.model.access.csv",
+        "views/library_menu.xml",
+        "views/library_book_views.xml",
+        "views/library_book_view_borrow.xml",
+        "views/library_book_view_state.xml",
+    ],
+    "images": ["static/description/icon.png"],
+    "application": True,
+    "installable": True,
+}

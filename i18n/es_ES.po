@@ -1,0 +1,152 @@
+# Translation of Odoo Module Library
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 17.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-01-21 00:00+0000\n"
+"PO-Revision-Date: 2026-01-21 00:00+0000\n"
+"Last-Translator: Auto\n"
+"Language-Team: Spanish (Spain)\n"
+"Language: es_ES\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. module: library
+#: model:ir.ui.menu,name:library.menu_library_root
+msgid "Library"
+msgstr "Biblioteca"
+
+#. module: library
+#: model:ir.ui.menu,name:library.menu_library_books
+#: model:ir.actions.act_window,name:library.action_library_books
+msgid "Books"
+msgstr "Libros"
+
+#. module: library
+#: model_terms:ir.ui.view,arch_db:library.view_library_book_form
+msgid "Book"
+msgstr "Libro"
+
+#. module: library
+#: model:ir.model,name:library.model_library_book
+msgid "Library Book"
+msgstr "Libro"
+
+#. module: library
+#: model_terms:ir.ui.view,arch_db:library.view_library_book_form_state_extend
+msgid "Loan"
+msgstr "Préstamo"
+
+#. module: library
+#: model_terms:ir.ui.view,arch_db:library.view_library_book_form_borrow_extend
+msgid "Mark as Borrowed"
+msgstr "Marcar como prestado"
+
+#. module: library
+#: model_terms:ir.ui.view,arch_db:library.view_library_book_form_state_extend
+msgid "Borrow"
+msgstr "Prestar"
+
+#. module: library
+#: model_terms:ir.ui.view,arch_db:library.view_library_book_form_state_extend
+msgid "Reserve"
+msgstr "Reservar"
+
+#. module: library
+#: model_terms:ir.ui.view,arch_db:library.view_library_book_form_state_extend
+msgid "Return / Available"
+msgstr "Devolver / Disponible"
+
+#. module: library
+#: model:ir.model.fields,field_description:library.field_library_book__name
+msgid "Title"
+msgstr "Título"
+
+#. module: library
+#: model:ir.model.fields,field_description:library.field_library_book__author
+msgid "Author"
+msgstr "Autor"
+
+#. module: library
+#: model:ir.model.fields,field_description:library.field_library_book__publication_date
+msgid "Publication Date"
+msgstr "Fecha de publicación"
+
+#. module: library
+#: model:ir.model.fields,field_description:library.field_library_book__state
+msgid "Status"
+msgstr "Estado"
+
+#. module: library
+#: model:ir.model.fields,field_description:library.field_library_book__borrower_id
+msgid "Borrowed By"
+msgstr "Prestado a"
+
+#. module: library
+#: model:ir.model.fields,field_description:library.field_library_book__borrow_date
+msgid "Borrow Date"
+msgstr "Fecha de préstamo"
+
+#. module: library
+#: model:ir.model.fields,field_description:library.field_library_book__library_id
+msgid "Library (Company)"
+msgstr "Librería (Compañía)"
+
+#. module: library
+#: model:res.groups,name:library.group_library_librarian
+msgid "Librarians"
+msgstr "Bibliotecarios"
+
+#. module: library
+#: model:ir.model.fields.selection,name:library.selection__library_book__state__available
+msgid "Available"
+msgstr "Disponible"
+
+#. module: library
+#: model:ir.model.fields.selection,name:library.selection__library_book__state__borrowed
+msgid "Borrowed"
+msgstr "Prestado"
+
+#. module: library
+#: model:ir.model.fields.selection,name:library.selection__library_book__state__reserved
+msgid "Reserved"
+msgstr "Reservado"
+
+#. module: library
+#: code:addons/library/models/library_book_borrow.py:17
+msgid "The book was marked as borrowed."
+msgstr "El libro fue marcado como prestado."
+
+#. module: library
+#: code:addons/library/models/library_book_state.py:34
+#, python-format
+msgid "Status changed from '%s' to '%s'%s"
+msgstr "Estado cambiado de '%s' a '%s'%s"
+
+#. module: library
+#: code:addons/library/models/library_book_state.py:39
+#, python-format
+msgid " — Borrowed by: %s"
+msgstr " — Prestado a: %s"
+
+#. module: library
+#: code:addons/library/models/library_book_state.py:52
+msgid "Only books in status 'available' can be borrowed."
+msgstr "Solo se puede prestar un libro en estado 'disponible'."
+
+#. module: library
+#: code:addons/library/models/library_book_state.py:55
+msgid "Select who the book is borrowed by."
+msgstr "Debe seleccionar a quién se presta el libro."
+
+#. module: library
+#: code:addons/library/models/library_book_state.py:73
+msgid "Only books in status 'available' can be reserved."
+msgstr "Solo se puede reservar un libro en estado 'disponible'."
+
+#. module: library
+#: code:addons/library/models/library_book_state.py:85
+msgid "The book is already available; no changes to apply."
+msgstr "El libro ya está disponible; no hay cambios que aplicar."

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+    <!-- Extensión: añade estado, botones y campos de préstamo -->
+    <record id="view_library_book_form_state_extend" model="ir.ui.view">
+        <field name="name">library.book.form.state.extend</field>
+        <field name="model">library.book</field>
+        <field name="inherit_id" ref="library.view_library_book_form"/>
+        <field name="arch" type="xml">
+            <!-- Estado y botones arriba -->
+            <xpath expr="//form/header" position="inside">
+                <field name="state" widget="statusbar" statusbar_visible="available,reserved,borrowed"/>
+                <button name="action_borrow" type="object" string="Borrow" class="oe_highlight" invisible="state != 'available'"/>
+                <button name="action_reserve" type="object" string="Reserve" invisible="state != 'available'"/>
+                <button name="action_set_available" type="object" string="Return / Available" invisible="state in ['available']"/>
+            </xpath>
+
+            <!-- Agrupar campos de préstamo ordenadamente -->
+            <xpath expr="//form/sheet/group" position="after">
+                <group string="Loan">
+                    <group>
+                        <field name="borrower_id" options="{'no_create': False}"/>
+                        <field name="borrow_date" readonly="1"/>
+                    </group>
+                    <group>
+                        <field name="library_id" readonly="1"/>
+                    </group>
+                </group>
+            </xpath>
+        </field>
+    </record>
+</odoo>
